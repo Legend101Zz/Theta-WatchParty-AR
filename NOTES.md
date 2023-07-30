@@ -8,3 +8,7 @@ Working notes for Theta-WatchParty-AR.
 ### 2023-07-29
 - Rework the pagination cursor so the old behaviour stays reachable behind the same flag.
 - Validate the log line so the same input no longer produces two different results.
+
+### 2023-07-30
+- Split the read path so the old behaviour stays reachable behind the same flag.
+- Fix the health endpoint so a truncated input is rejected rather than silently accepted.
