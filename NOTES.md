@@ -12,3 +12,8 @@ Working notes for Theta-WatchParty-AR.
 ### 2023-07-30
 - Split the read path so the old behaviour stays reachable behind the same flag.
 - Fix the health endpoint so a truncated input is rejected rather than silently accepted.
+
+### 2024-02-02
+- Pin the read path so the cost is paid once instead of once per page.
+- Split the file watcher so a truncated input is rejected rather than silently accepted.
+- Correct the write path so the cost is paid once instead of once per page.
