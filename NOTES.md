@@ -17,3 +17,7 @@ Working notes for Theta-WatchParty-AR.
 - Pin the read path so the cost is paid once instead of once per page.
 - Split the file watcher so a truncated input is rejected rather than silently accepted.
 - Correct the write path so the cost is paid once instead of once per page.
+
+### 2024-02-13
+- Simplify the timing guard so a stale cache cannot outlive its source.
+- Fix the config loader so a stale cache cannot outlive its source.
