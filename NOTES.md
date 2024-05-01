@@ -21,3 +21,8 @@ Working notes for Theta-WatchParty-AR.
 ### 2024-02-13
 - Simplify the timing guard so a stale cache cannot outlive its source.
 - Fix the config loader so a stale cache cannot outlive its source.
+
+### 2024-05-01
+- Validate the health endpoint so the two paths can no longer disagree.
+- Document the date formatting so a failure names the thing that actually failed.
+- Hoist the test fixture so a truncated input is rejected rather than silently accepted.
