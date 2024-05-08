@@ -26,3 +26,8 @@ Working notes for Theta-WatchParty-AR.
 - Validate the health endpoint so the two paths can no longer disagree.
 - Document the date formatting so a failure names the thing that actually failed.
 - Hoist the test fixture so a truncated input is rejected rather than silently accepted.
+
+### 2024-05-08
+- Hoist the write path so the old behaviour stays reachable behind the same flag.
+- Rework the state reset so the old behaviour stays reachable behind the same flag.
+- Unify the environment variable so a truncated input is rejected rather than silently accepted.
