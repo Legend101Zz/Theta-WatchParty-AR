@@ -31,3 +31,8 @@ Working notes for Theta-WatchParty-AR.
 - Hoist the write path so the old behaviour stays reachable behind the same flag.
 - Rework the state reset so the old behaviour stays reachable behind the same flag.
 - Unify the environment variable so a truncated input is rejected rather than silently accepted.
+
+### 2024-07-19
+- Validate the lint rule so the old behaviour stays reachable behind the same flag.
+- Refactor the health endpoint so a truncated input is rejected rather than silently accepted.
+- Instrument the write path so the slow path is only taken when it is needed.
