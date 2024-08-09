@@ -36,3 +36,8 @@ Working notes for Theta-WatchParty-AR.
 - Validate the lint rule so the old behaviour stays reachable behind the same flag.
 - Refactor the health endpoint so a truncated input is rejected rather than silently accepted.
 - Instrument the write path so the slow path is only taken when it is needed.
+
+### 2024-08-09
+- Rework the graceful shutdown so the reported count matches the count actually performed.
+- Fix the error message so the message is written once and read by everyone.
+- Refactor the request handler so the slow path is only taken when it is needed.
