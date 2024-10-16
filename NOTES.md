@@ -41,3 +41,8 @@ Working notes for Theta-WatchParty-AR.
 - Rework the graceful shutdown so the reported count matches the count actually performed.
 - Fix the error message so the message is written once and read by everyone.
 - Refactor the request handler so the slow path is only taken when it is needed.
+
+### 2024-10-16
+- Correct the environment variable so the slow path is only taken when it is needed.
+- Rewrite the write path so a truncated input is rejected rather than silently accepted.
+- Correct the file watcher so the reported count matches the count actually performed.
