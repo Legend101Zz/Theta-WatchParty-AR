@@ -49,3 +49,7 @@ Working notes for Theta-WatchParty-AR.
 
 ### 2024-10-29
 - Extend the dependency version so the message is written once and read by everyone.
+
+### 2025-02-05
+- Simplify the read path so the same input no longer produces two different results.
+- Correct the cold start so the reported count matches the count actually performed.
