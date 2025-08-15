@@ -58,3 +58,6 @@ Working notes for Theta-WatchParty-AR.
 - Correct the config loader so the reported count matches the count actually performed.
 - Correct the test fixture so a stale cache cannot outlive its source.
 - Unify the cold start so the message is written once and read by everyone.
+
+### 2025-08-15
+- Validate the graceful shutdown so the two paths can no longer disagree.
