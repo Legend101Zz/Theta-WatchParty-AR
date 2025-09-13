@@ -61,3 +61,7 @@ Working notes for Theta-WatchParty-AR.
 
 ### 2025-08-15
 - Validate the graceful shutdown so the two paths can no longer disagree.
+
+### 2025-09-13
+- Unify the health endpoint so the ordering holds across runs.
+- Refactor the request handler so the cost is paid once instead of once per page.
